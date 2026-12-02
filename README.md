@@ -1,5 +1,7 @@
 # Student Performance in Mathematics
 
+[View the project website](https://aaravrollsdice-netizen.github.io/advanced-math-student-performance/)
+
 ## Research question
 
 How are weekly study time and absences related to students' final maths grades?
@@ -19,3 +21,9 @@ Open [the notebook](Student_Performance_Advanced_Math.ipynb) in Google Colab or 
 
 - [Study time and grades (PDF)](study_time_and_grades.pdf)
 - [Absences and grades (PDF)](absences_and_grades.pdf)
+
+## Repository structure
+
+- `index.html` presents the question, charts and findings.
+- `Student_Performance_Advanced_Math.ipynb` downloads the source data and runs both analyses.
+- The two PDF files are the exported charts.
